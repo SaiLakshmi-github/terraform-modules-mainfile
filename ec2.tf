@@ -44,6 +44,6 @@ module "dev_iam_1" {
   source  = "app.terraform.io/sai_terraform_devsecops/terraform-modules-iam/git"
   version = "1.0.0"
   environment         = module.dev_vpc_1.environment
-  rolename            = "SaiTMRole"
-  instanceprofilename = "SaiTMinstprofile"
+  rolename            = "SaiTRole"
+  instanceprofilename = "SaiTRinstprofile"
 }
